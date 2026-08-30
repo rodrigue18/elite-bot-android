@@ -1,0 +1,59 @@
+# Gradle
+.gradle/
+*.gradle
+build/
+.DS_Store
+
+# Android Studio
+.idea/
+*.iml
+*.apk
+*.aar
+*.ap_
+*.dex
+*.class
+*.jar
+*.rar
+*.zip
+*.tar.gz
+*.rar
+.externalNativeBuild/
+.cxx/
+
+# Environment
+.env
+.env.local
+local.properties
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Dependencies
+node_modules/
+/vendor/
+
+# Local properties file
+local.properties
+
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Test files
+instrumentation-test/
+androidTest/
